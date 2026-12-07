@@ -1,0 +1,111 @@
+trial_name,nct_id,drug,setting,endpoint,endpoint_type,mortality_scope,exp_n,ctrl_n,exp_events_ub,exp_events_lb,ctrl_events_ub,ctrl_events_lb,exp_pct_ub,ctrl_pct_ub,matched_pt_count,matched_pts_detail
+MONALEESA-2,NCT01958021,Ribociclib,metastatic,any_sae,unique_subject,safety_set,334,330,108,108,62,62,32.335,18.788,0,
+MONALEESA-2,NCT01958021,Ribociclib,metastatic,any_other_ae,unique_subject,safety_set,334,330,331,331,317,317,99.102,96.061,0,
+MONALEESA-2,NCT01958021,Ribociclib,metastatic,all_cause_mortality,unique_subject,on_treatment_only,334,334,8,8,3,3,2.395,0.898,0,
+MONALEESA-2,NCT01958021,Ribociclib,metastatic,febrile_neutropenia_neutropenia_sae,sae_pt_basket,safety_set,334,330,7,3,0,0,2.096,0.0,3,Febrile neutropenia(3/0); Neutropenia(3/0); Neutrophil count decreased(1/0)
+MONALEESA-2,NCT01958021,Ribociclib,metastatic,qtc_arrhythmia_cardiac_sae,sae_pt_basket,safety_set,334,330,9,4,2,2,2.695,0.606,5,Arrhythmia(1/0); Cardiac arrest(1/0); Electrocardiogram QT prolonged(2/0); Sudden death(1/0); Syncope(4/2)
+MONALEESA-2,NCT01958021,Ribociclib,metastatic,hepatobiliary_dili_sae,sae_pt_basket,safety_set,334,330,18,4,1,1,5.389,0.303,10,Alanine aminotransferase increased(4/0); Aspartate aminotransferase increased(3/0); Autoimmune hepatitis(1/0); Blood bilirubin increased(1/0); Drug-induced liver injury(1/0); Hepatic cytolysis(1/0); Hepatic failure(2/1); Hepatic function abnormal(1/0); Hepatotoxicity(3/0); Hypertransaminasaemia(1/0)
+MONALEESA-2,NCT01958021,Ribociclib,metastatic,ild_pneumonitis_sae,sae_pt_basket,safety_set,334,330,0,0,0,0,0.0,0.0,0,
+MONALEESA-2,NCT01958021,Ribociclib,metastatic,vte_pe_dvt_sae,sae_pt_basket,safety_set,334,330,5,4,3,2,1.497,0.909,3,Embolism(1/0); Pulmonary embolism(4/2); Subclavian vein thrombosis(0/1)
+MONALEESA-2,NCT01958021,Ribociclib,metastatic,diarrhea_gi_dehydration_aki_sae,sae_pt_basket,safety_set,334,330,13,4,5,2,3.892,1.515,5,Acute kidney injury(3/1); Colitis(2/0); Dehydration(4/2); Diarrhoea(2/0); Renal failure(2/2)
+MONALEESA-2,NCT01958021,Ribociclib,metastatic,serious_infection_pneumonia_sepsis_sae,sae_pt_basket,safety_set,334,330,18,8,5,3,5.389,1.515,6,Atypical pneumonia(1/0); Cellulitis(2/1); Pneumonia(8/3); Sepsis(3/1); Urinary tract infection(3/0); Urosepsis(1/0)
+MONALEESA-2,NCT01958021,Ribociclib,metastatic,scar_cutaneous_sae,sae_pt_basket,safety_set,334,330,0,0,0,0,0.0,0.0,0,
+MONALEESA-3,NCT02422615,Ribociclib,metastatic,any_sae,unique_subject,safety_set,483,241,179,179,51,51,37.06,21.162,0,
+MONALEESA-3,NCT02422615,Ribociclib,metastatic,any_other_ae,unique_subject,safety_set,483,241,475,475,225,225,98.344,93.361,0,
+MONALEESA-3,NCT02422615,Ribociclib,metastatic,all_cause_mortality,unique_subject,on_treatment_only,483,241,13,13,8,8,2.692,3.32,0,
+MONALEESA-3,NCT02422615,Ribociclib,metastatic,febrile_neutropenia_neutropenia_sae,sae_pt_basket,safety_set,483,241,15,7,0,0,3.106,0.0,4,Febrile neutropenia(6/0); Neutropenia(7/0); Neutropenic sepsis(1/0); Neutrophil count decreased(1/0)
+MONALEESA-3,NCT02422615,Ribociclib,metastatic,qtc_arrhythmia_cardiac_sae,sae_pt_basket,safety_set,483,241,6,2,1,1,1.242,0.415,4,Electrocardiogram QT prolonged(2/1); Syncope(2/0); Tachyarrhythmia(1/0); Ventricular arrhythmia(1/0)
+MONALEESA-3,NCT02422615,Ribociclib,metastatic,hepatobiliary_dili_sae,sae_pt_basket,safety_set,483,241,14,4,3,2,2.899,1.245,10,Acute hepatic failure(0/2); Alanine aminotransferase increased(4/0); Aspartate aminotransferase increased(3/0); Drug-induced liver injury(1/1); Hepatic cytolysis(1/0); Hepatic enzyme increased(1/0); Hepatic failure(1/0); Hepatotoxicity(1/0); Liver function test abnormal(1/0); Liver function test increased(1/0)
+MONALEESA-3,NCT02422615,Ribociclib,metastatic,ild_pneumonitis_sae,sae_pt_basket,safety_set,483,241,2,1,0,0,0.414,0.0,2,Acute respiratory distress syndrome(1/0); Pneumonitis(1/0)
+MONALEESA-3,NCT02422615,Ribociclib,metastatic,vte_pe_dvt_sae,sae_pt_basket,safety_set,483,241,7,5,3,3,1.449,1.245,3,Deep vein thrombosis(1/0); Embolism(1/0); Pulmonary embolism(5/3)
+MONALEESA-3,NCT02422615,Ribociclib,metastatic,diarrhea_gi_dehydration_aki_sae,sae_pt_basket,safety_set,483,241,16,6,2,1,3.313,0.83,6,Acute kidney injury(6/0); Colitis(1/0); Dehydration(4/1); Diarrhoea(2/1); Prerenal failure(1/0); Renal failure(2/0)
+MONALEESA-3,NCT02422615,Ribociclib,metastatic,serious_infection_pneumonia_sepsis_sae,sae_pt_basket,safety_set,483,241,28,13,7,3,5.797,2.905,9,Breast cellulitis(1/0); COVID-19 pneumonia(2/0); Cellulitis(1/0); Lower respiratory tract infection(1/1); Pneumonia influenzal(1/0); Pneumonia(13/3); Sepsis(3/0); Urinary tract infection(4/2); Urosepsis(2/1)
+MONALEESA-3,NCT02422615,Ribociclib,metastatic,scar_cutaneous_sae,sae_pt_basket,safety_set,483,241,0,0,0,0,0.0,0.0,0,
+MONALEESA-7,NCT02278120,Ribociclib,metastatic,any_sae,unique_subject,safety_set,335,337,81,81,49,49,24.179,14.54,0,
+MONALEESA-7,NCT02278120,Ribociclib,metastatic,any_other_ae,unique_subject,safety_set,335,337,326,326,312,312,97.313,92.582,0,
+MONALEESA-7,NCT02278120,Ribociclib,metastatic,all_cause_mortality,unique_subject,on_treatment_only,335,337,5,5,6,6,1.493,1.78,0,
+MONALEESA-7,NCT02278120,Ribociclib,metastatic,febrile_neutropenia_neutropenia_sae,sae_pt_basket,safety_set,335,337,6,5,2,1,1.791,0.593,2,Febrile neutropenia(5/1); Neutropenia(1/1)
+MONALEESA-7,NCT02278120,Ribociclib,metastatic,qtc_arrhythmia_cardiac_sae,sae_pt_basket,safety_set,335,337,1,1,1,1,0.299,0.297,2,Arrhythmia(0/1); Syncope(1/0)
+MONALEESA-7,NCT02278120,Ribociclib,metastatic,hepatobiliary_dili_sae,sae_pt_basket,safety_set,335,337,9,4,7,2,2.687,2.077,8,Alanine aminotransferase increased(1/2); Aspartate aminotransferase increased(1/2); Drug-induced liver injury(4/1); Hepatic enzyme increased(1/0); Hepatitis(1/0); Hepatotoxicity(0/1); Hyperbilirubinaemia(0/1); Liver disorder(1/0)
+MONALEESA-7,NCT02278120,Ribociclib,metastatic,ild_pneumonitis_sae,sae_pt_basket,safety_set,335,337,0,0,0,0,0.0,0.0,0,
+MONALEESA-7,NCT02278120,Ribociclib,metastatic,vte_pe_dvt_sae,sae_pt_basket,safety_set,335,337,4,2,1,1,1.194,0.297,3,Deep vein thrombosis(1/0); Pulmonary embolism(2/1); Superior sagittal sinus thrombosis(1/0)
+MONALEESA-7,NCT02278120,Ribociclib,metastatic,diarrhea_gi_dehydration_aki_sae,sae_pt_basket,safety_set,335,337,2,2,5,2,0.597,1.484,3,Dehydration(0/1); Diarrhoea(2/2); Renal failure(0/2)
+MONALEESA-7,NCT02278120,Ribociclib,metastatic,serious_infection_pneumonia_sepsis_sae,sae_pt_basket,safety_set,335,337,10,5,4,2,2.985,1.187,6,Atypical pneumonia(1/0); Bacteraemia(0/2); Cellulitis(2/1); Pneumonia(5/1); Sepsis(1/0); Urinary tract infection(1/0)
+MONALEESA-7,NCT02278120,Ribociclib,metastatic,scar_cutaneous_sae,sae_pt_basket,safety_set,335,337,0,0,0,0,0.0,0.0,0,
+PALOMA-2,NCT01740427,Palbociclib,metastatic,any_sae,unique_subject,safety_set,444,222,125,125,38,38,28.153,17.117,0,
+PALOMA-2,NCT01740427,Palbociclib,metastatic,any_other_ae,unique_subject,safety_set,444,222,435,435,209,209,97.973,94.144,0,
+PALOMA-2,NCT01740427,Palbociclib,metastatic,all_cause_mortality,unique_subject,on_treatment_28d,444,222,16,16,6,6,3.604,2.703,0,
+PALOMA-2,NCT01740427,Palbociclib,metastatic,febrile_neutropenia_neutropenia_sae,sae_pt_basket,safety_set,444,222,10,8,0,0,2.252,0.0,3,Febrile neutropenia(8/0); Neutropenia(1/0); Neutrophil count decreased(1/0)
+PALOMA-2,NCT01740427,Palbociclib,metastatic,qtc_arrhythmia_cardiac_sae,sae_pt_basket,safety_set,444,222,5,3,1,1,1.126,0.45,4,Cardiac arrest(0/1); Electrocardiogram QT prolonged(1/0); Sudden death(1/0); Syncope(3/0)
+PALOMA-2,NCT01740427,Palbociclib,metastatic,hepatobiliary_dili_sae,sae_pt_basket,safety_set,444,222,4,2,0,0,0.901,0.0,2,Alanine aminotransferase increased(2/0); Aspartate aminotransferase increased(2/0)
+PALOMA-2,NCT01740427,Palbociclib,metastatic,ild_pneumonitis_sae,sae_pt_basket,safety_set,444,222,2,1,0,0,0.45,0.0,2,Interstitial lung disease(1/0); Pneumonitis(1/0)
+PALOMA-2,NCT01740427,Palbociclib,metastatic,vte_pe_dvt_sae,sae_pt_basket,safety_set,444,222,6,4,4,3,1.351,1.802,2,Deep vein thrombosis(2/1); Pulmonary embolism(4/3)
+PALOMA-2,NCT01740427,Palbociclib,metastatic,diarrhea_gi_dehydration_aki_sae,sae_pt_basket,safety_set,444,222,7,5,1,1,1.577,0.45,4,Acute kidney injury(5/0); Colitis(0/1); Dehydration(1/0); Diarrhoea(1/0)
+PALOMA-2,NCT01740427,Palbociclib,metastatic,serious_infection_pneumonia_sepsis_sae,sae_pt_basket,safety_set,444,222,18,6,7,5,4.054,3.153,9,Breast cellulitis(1/0); Cellulitis(2/0); Lower respiratory tract infection bacterial(0/1); Lower respiratory tract infection(0/1); Pneumonia(4/5); Sepsis(3/0); Staphylococcal bacteraemia(1/0); Urinary tract infection(6/0); Urosepsis(1/0)
+PALOMA-2,NCT01740427,Palbociclib,metastatic,scar_cutaneous_sae,sae_pt_basket,safety_set,444,222,0,0,0,0,0.0,0.0,0,
+PALOMA-3,NCT01942135,Palbociclib,metastatic,any_sae,unique_subject,safety_set,345,172,78,78,33,33,22.609,19.186,0,
+PALOMA-3,NCT01942135,Palbociclib,metastatic,any_other_ae,unique_subject,safety_set,345,172,341,341,161,161,98.841,93.605,0,
+PALOMA-3,NCT01942135,Palbociclib,metastatic,all_cause_mortality,unique_subject,full_posted_followup,347,174,201,201,109,109,57.925,62.644,0,
+PALOMA-3,NCT01942135,Palbociclib,metastatic,febrile_neutropenia_neutropenia_sae,sae_pt_basket,safety_set,345,172,9,4,0,0,2.609,0.0,4,Febrile neutropenia(3/0); Neutropenia(4/0); Neutropenic sepsis(1/0); Neutrophil count decreased(1/0)
+PALOMA-3,NCT01942135,Palbociclib,metastatic,qtc_arrhythmia_cardiac_sae,sae_pt_basket,safety_set,345,172,1,1,0,0,0.29,0.0,1,Electrocardiogram QT prolonged(1/0)
+PALOMA-3,NCT01942135,Palbociclib,metastatic,hepatobiliary_dili_sae,sae_pt_basket,safety_set,345,172,3,2,0,0,0.87,0.0,2,Alanine aminotransferase increased(1/0); Hepatic failure(2/0)
+PALOMA-3,NCT01942135,Palbociclib,metastatic,ild_pneumonitis_sae,sae_pt_basket,safety_set,345,172,0,0,1,1,0.0,0.581,1,Acute respiratory distress syndrome(0/1)
+PALOMA-3,NCT01942135,Palbociclib,metastatic,vte_pe_dvt_sae,sae_pt_basket,safety_set,345,172,7,4,0,0,2.029,0.0,2,Deep vein thrombosis(3/0); Pulmonary embolism(4/0)
+PALOMA-3,NCT01942135,Palbociclib,metastatic,diarrhea_gi_dehydration_aki_sae,sae_pt_basket,safety_set,345,172,1,1,1,1,0.29,0.581,2,Dehydration(1/0); Diarrhoea(0/1)
+PALOMA-3,NCT01942135,Palbociclib,metastatic,serious_infection_pneumonia_sepsis_sae,sae_pt_basket,safety_set,345,172,11,3,4,2,3.188,2.326,9,Atypical pneumonia(0/1); Bacteraemia(1/0); Cellulitis(2/0); Escherichia sepsis(1/0); Lower respiratory tract infection(1/0); Pneumonia(3/2); Sepsis(1/0); Urinary tract infection(1/1); Urosepsis(1/0)
+PALOMA-3,NCT01942135,Palbociclib,metastatic,scar_cutaneous_sae,sae_pt_basket,safety_set,345,172,0,0,0,0,0.0,0.0,0,
+PALLAS,NCT02513394,Palbociclib,adjuvant_ebc,any_sae,unique_subject,safety_set,2841,2902,369,369,229,229,12.988,7.891,0,
+PALLAS,NCT02513394,Palbociclib,adjuvant_ebc,any_other_ae,unique_subject,safety_set,2841,2902,2824,2824,2600,2600,99.402,89.593,0,
+PALLAS,NCT02513394,Palbociclib,adjuvant_ebc,all_cause_mortality,unique_subject,full_posted_followup,2841,2902,99,99,76,76,3.485,2.619,0,
+PALLAS,NCT02513394,Palbociclib,adjuvant_ebc,febrile_neutropenia_neutropenia_sae,sae_pt_basket,safety_set,2841,2902,18,13,0,0,0.634,0.0,3,Febrile neutropenia(13/0); Neutropenia(4/0); Neutrophil count decreased(1/0)
+PALLAS,NCT02513394,Palbociclib,adjuvant_ebc,qtc_arrhythmia_cardiac_sae,sae_pt_basket,safety_set,2841,2902,3,2,4,4,0.106,0.138,2,Cardiac arrest(1/0); Syncope(2/4)
+PALLAS,NCT02513394,Palbociclib,adjuvant_ebc,hepatobiliary_dili_sae,sae_pt_basket,safety_set,2841,2902,5,1,2,1,0.176,0.069,7,Acute hepatic failure(0/1); Alanine aminotransferase increased(1/0); Blood bilirubin increased(1/0); Drug-induced liver injury(1/0); Hepatic failure(0/1); Hepatitis acute(1/0); Liver function test increased(1/0)
+PALLAS,NCT02513394,Palbociclib,adjuvant_ebc,ild_pneumonitis_sae,sae_pt_basket,safety_set,2841,2902,6,4,0,0,0.211,0.0,3,Acute respiratory distress syndrome(1/0); Pneumonitis(4/0); Pulmonary fibrosis(1/0)
+PALLAS,NCT02513394,Palbociclib,adjuvant_ebc,vte_pe_dvt_sae,sae_pt_basket,safety_set,2841,2902,20,13,7,5,0.704,0.241,4,Axillary vein thrombosis(1/0); Deep vein thrombosis(2/0); Embolism(4/2); Pulmonary embolism(13/5)
+PALLAS,NCT02513394,Palbociclib,adjuvant_ebc,diarrhea_gi_dehydration_aki_sae,sae_pt_basket,safety_set,2841,2902,9,4,2,1,0.317,0.069,4,Acute kidney injury(4/1); Colitis(2/0); Dehydration(1/0); Diarrhoea(2/1)
+PALLAS,NCT02513394,Palbociclib,adjuvant_ebc,serious_infection_pneumonia_sepsis_sae,sae_pt_basket,safety_set,2841,2902,79,24,37,10,2.781,1.275,13,Breast cellulitis(16/10); COVID-19 pneumonia(1/1); Cellulitis(24/9); Erysipelothrix sepsis(0/1); Escherichia sepsis(1/0); Listeria sepsis(1/0); Lower respiratory tract infection(2/1); Pneumonia(16/7); Sepsis(8/3); Septic shock(1/1); Staphylococcal bacteraemia(0/1); Urinary tract infection(8/3); Urosepsis(1/0)
+PALLAS,NCT02513394,Palbociclib,adjuvant_ebc,scar_cutaneous_sae,sae_pt_basket,safety_set,2841,2902,0,0,0,0,0.0,0.0,0,
+PENELOPE-B,NCT01864746,Palbociclib,adjuvant_ebc,any_sae,unique_subject,safety_set,633,611,64,64,65,65,10.111,10.638,0,
+PENELOPE-B,NCT01864746,Palbociclib,adjuvant_ebc,any_other_ae,unique_subject,safety_set,633,611,632,632,610,610,99.842,99.836,0,
+PENELOPE-B,NCT01864746,Palbociclib,adjuvant_ebc,all_cause_mortality,unique_subject,full_posted_followup,633,611,63,63,67,67,9.953,10.966,0,
+PENELOPE-B,NCT01864746,Palbociclib,adjuvant_ebc,febrile_neutropenia_neutropenia_sae,sae_pt_basket,safety_set,633,611,6,2,0,0,0.948,0.0,3,Febrile neutropenia(2/0); Neutropenia(2/0); Neutropenic sepsis(2/0)
+PENELOPE-B,NCT01864746,Palbociclib,adjuvant_ebc,qtc_arrhythmia_cardiac_sae,sae_pt_basket,safety_set,633,611,0,0,0,0,0.0,0.0,0,
+PENELOPE-B,NCT01864746,Palbociclib,adjuvant_ebc,hepatobiliary_dili_sae,sae_pt_basket,safety_set,633,611,0,0,0,0,0.0,0.0,0,
+PENELOPE-B,NCT01864746,Palbociclib,adjuvant_ebc,ild_pneumonitis_sae,sae_pt_basket,safety_set,633,611,0,0,0,0,0.0,0.0,0,
+PENELOPE-B,NCT01864746,Palbociclib,adjuvant_ebc,vte_pe_dvt_sae,sae_pt_basket,safety_set,633,611,2,2,3,2,0.316,0.491,2,Pulmonary embolism(2/1); Thrombosis(0/2)
+PENELOPE-B,NCT01864746,Palbociclib,adjuvant_ebc,diarrhea_gi_dehydration_aki_sae,sae_pt_basket,safety_set,633,611,0,0,0,0,0.0,0.0,0,
+PENELOPE-B,NCT01864746,Palbociclib,adjuvant_ebc,serious_infection_pneumonia_sepsis_sae,sae_pt_basket,safety_set,633,611,4,4,5,5,0.632,0.818,1,Cellulitis(4/5)
+PENELOPE-B,NCT01864746,Palbociclib,adjuvant_ebc,scar_cutaneous_sae,sae_pt_basket,safety_set,633,611,0,0,0,0,0.0,0.0,0,
+MONARCH-2,NCT02107703,Abemaciclib,metastatic,any_sae,unique_subject,safety_set,441,223,129,129,33,33,29.252,14.798,0,
+MONARCH-2,NCT02107703,Abemaciclib,metastatic,any_other_ae,unique_subject,safety_set,441,223,432,432,194,194,97.959,86.996,0,
+MONARCH-2,NCT02107703,Abemaciclib,metastatic,all_cause_mortality,unique_subject,full_posted_followup,446,223,283,283,157,157,63.453,70.404,0,
+MONARCH-2,NCT02107703,Abemaciclib,metastatic,febrile_neutropenia_neutropenia_sae,sae_pt_basket,safety_set,441,223,4,3,1,1,0.907,0.448,2,Febrile neutropenia(3/0); Neutropenia(1/1)
+MONARCH-2,NCT02107703,Abemaciclib,metastatic,qtc_arrhythmia_cardiac_sae,sae_pt_basket,safety_set,441,223,4,2,3,1,0.907,1.345,4,Cardiac arrest(0/1); Electrocardiogram qt prolonged(1/0); Syncope(2/1); Ventricular tachycardia(1/1)
+MONARCH-2,NCT02107703,Abemaciclib,metastatic,hepatobiliary_dili_sae,sae_pt_basket,safety_set,441,223,9,2,0,0,2.041,0.0,6,Alanine aminotransferase increased(1/0); Aspartate aminotransferase increased(1/0); Blood bilirubin increased(1/0); Drug-induced liver injury(2/0); Hepatic failure(2/0); Hepatic function abnormal(2/0)
+MONARCH-2,NCT02107703,Abemaciclib,metastatic,ild_pneumonitis_sae,sae_pt_basket,safety_set,441,223,3,3,0,0,0.68,0.0,1,Pneumonitis(3/0)
+MONARCH-2,NCT02107703,Abemaciclib,metastatic,vte_pe_dvt_sae,sae_pt_basket,safety_set,441,223,9,9,1,1,2.041,0.448,1,Embolism(9/1)
+MONARCH-2,NCT02107703,Abemaciclib,metastatic,diarrhea_gi_dehydration_aki_sae,sae_pt_basket,safety_set,441,223,15,9,1,1,3.401,0.448,3,Acute kidney injury(3/0); Dehydration(3/1); Diarrhoea(9/0)
+MONARCH-2,NCT02107703,Abemaciclib,metastatic,serious_infection_pneumonia_sepsis_sae,sae_pt_basket,safety_set,441,223,23,13,3,1,5.215,1.345,6,Cellulitis(1/0); Lower respiratory tract infection(1/0); Pneumonia(13/0); Salmonella bacteraemia(0/1); Sepsis(6/1); Urinary tract infection(2/1)
+MONARCH-2,NCT02107703,Abemaciclib,metastatic,scar_cutaneous_sae,sae_pt_basket,safety_set,441,223,0,0,0,0,0.0,0.0,0,
+MONARCH-3,NCT02246621,Abemaciclib,metastatic,any_sae,unique_subject,safety_set,327,161,102,102,27,27,31.193,16.77,0,
+MONARCH-3,NCT02246621,Abemaciclib,metastatic,any_other_ae,unique_subject,safety_set,327,161,322,322,141,141,98.471,87.578,0,
+MONARCH-3,NCT02246621,Abemaciclib,metastatic,all_cause_mortality,unique_subject,full_posted_followup,328,165,63,63,30,30,19.207,18.182,0,
+MONARCH-3,NCT02246621,Abemaciclib,metastatic,febrile_neutropenia_neutropenia_sae,sae_pt_basket,safety_set,327,161,2,2,0,0,0.612,0.0,1,Neutropenia(2/0)
+MONARCH-3,NCT02246621,Abemaciclib,metastatic,qtc_arrhythmia_cardiac_sae,sae_pt_basket,safety_set,327,161,2,1,1,1,0.612,0.621,3,Sudden death(0/1); Syncope(1/0); Ventricular arrhythmia(1/0)
+MONARCH-3,NCT02246621,Abemaciclib,metastatic,hepatobiliary_dili_sae,sae_pt_basket,safety_set,327,161,4,1,0,0,1.223,0.0,4,Alanine aminotransferase increased(1/0); Aspartate aminotransferase increased(1/0); Blood bilirubin increased(1/0); Hepatitis toxic(1/0)
+MONARCH-3,NCT02246621,Abemaciclib,metastatic,ild_pneumonitis_sae,sae_pt_basket,safety_set,327,161,5,4,0,0,1.529,0.0,2,Pneumonitis(4/0); Pulmonary fibrosis(1/0)
+MONARCH-3,NCT02246621,Abemaciclib,metastatic,vte_pe_dvt_sae,sae_pt_basket,safety_set,327,161,9,8,1,1,2.752,0.621,2,Embolism(8/1); Pelvic venous thrombosis(1/0)
+MONARCH-3,NCT02246621,Abemaciclib,metastatic,diarrhea_gi_dehydration_aki_sae,sae_pt_basket,safety_set,327,161,15,5,2,2,4.587,1.242,4,Acute kidney injury(5/0); Colitis(1/0); Dehydration(4/2); Diarrhoea(5/0)
+MONARCH-3,NCT02246621,Abemaciclib,metastatic,serious_infection_pneumonia_sepsis_sae,sae_pt_basket,safety_set,327,161,9,4,2,1,2.752,1.242,4,Bacteraemia(1/0); Cellulitis(2/0); Sepsis(2/1); Urinary tract infection(4/1)
+MONARCH-3,NCT02246621,Abemaciclib,metastatic,scar_cutaneous_sae,sae_pt_basket,safety_set,327,161,0,0,0,0,0.0,0.0,0,
+monarchE,NCT03155997,Abemaciclib,adjuvant_ebc,any_sae,unique_subject,safety_set,2791,2800,344,344,202,202,12.325,7.214,0,
+monarchE,NCT03155997,Abemaciclib,adjuvant_ebc,any_other_ae,unique_subject,safety_set,2791,2800,2723,2723,2318,2318,97.564,82.786,0,
+monarchE,NCT03155997,Abemaciclib,adjuvant_ebc,all_cause_mortality,unique_subject,full_posted_followup,2791,2800,38,38,36,36,1.362,1.286,0,
+monarchE,NCT03155997,Abemaciclib,adjuvant_ebc,febrile_neutropenia_neutropenia_sae,sae_pt_basket,safety_set,2791,2800,7,4,1,1,0.251,0.036,2,Febrile neutropenia(4/0); Neutropenia(3/1)
+monarchE,NCT03155997,Abemaciclib,adjuvant_ebc,qtc_arrhythmia_cardiac_sae,sae_pt_basket,safety_set,2791,2800,7,4,3,2,0.251,0.107,4,Cardiac arrest(2/0); Sudden death(0/1); Syncope(4/2); Ventricular fibrillation(1/0)
+monarchE,NCT03155997,Abemaciclib,adjuvant_ebc,hepatobiliary_dili_sae,sae_pt_basket,safety_set,2791,2800,15,5,4,1,0.537,0.143,6,Alanine aminotransferase increased(5/1); Aspartate aminotransferase increased(5/1); Drug-induced liver injury(1/0); Hepatic function abnormal(2/1); Jaundice(0/1); Transaminases increased(2/0)
+monarchE,NCT03155997,Abemaciclib,adjuvant_ebc,ild_pneumonitis_sae,sae_pt_basket,safety_set,2791,2800,10,7,0,0,0.358,0.0,3,Interstitial lung disease(2/0); Organising pneumonia(1/0); Pneumonitis(7/0)
+monarchE,NCT03155997,Abemaciclib,adjuvant_ebc,vte_pe_dvt_sae,sae_pt_basket,safety_set,2791,2800,37,16,7,3,1.326,0.25,6,Cerebral venous thrombosis(2/0); Deep vein thrombosis(16/3); Embolism(1/0); Jugular vein thrombosis(0/1); Pulmonary embolism(16/3); Thrombophlebitis(2/0)
+monarchE,NCT03155997,Abemaciclib,adjuvant_ebc,diarrhea_gi_dehydration_aki_sae,sae_pt_basket,safety_set,2791,2800,32,15,3,3,1.147,0.107,6,Acute kidney injury(4/0); Colitis(3/3); Dehydration(7/0); Diarrhoea(15/0); Renal failure(2/0); Renal impairment(1/0)
+monarchE,NCT03155997,Abemaciclib,adjuvant_ebc,serious_infection_pneumonia_sepsis_sae,sae_pt_basket,safety_set,2791,2800,62,23,39,14,2.221,1.393,13,Bacteraemia(2/1); Breast cellulitis(5/4); Cellulitis(11/9); Lower respiratory tract infection(1/1); Pneumonia aspiration(0/1); Pneumonia bacterial(1/1); Pneumonia influenzal(1/0); Pneumonia streptococcal(1/0); Pneumonia(23/14); Sepsis(5/2); Septic shock(0/1); Urinary tract infection(12/4); Urosepsis(0/1)
+monarchE,NCT03155997,Abemaciclib,adjuvant_ebc,scar_cutaneous_sae,sae_pt_basket,safety_set,2791,2800,0,0,0,0,0.0,0.0,0,

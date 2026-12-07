@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these data, scripts, or findings, please cite this work as below."
+type: software
+title: "Comparative Pharmacovigilance and FDA Label Alignment of CDK4/6 Inhibitors in Early and Metastatic Breast Cancer"
+authors:
+  - family-names: Bailey
+    given-names: Jacob M.
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    email: jacob.michael.bailey@gmail.com
+date-released: "2026-12-07"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/jmbailey-bio/CDK4-6-Inhibitors-Breast-Cancer-Pharmacovigilance"
+keywords:
+  - breast cancer
+  - CDK4/6 inhibitors
+  - ribociclib
+  - palbociclib
+  - abemaciclib
+  - pharmacovigilance
+  - ClinicalTrials.gov
+  - OpenFDA FAERS
+  - QTc prolongation
+  - drug-induced liver injury
+  - interstitial lung disease
+  - venous thromboembolism
+  - drug-drug interactions
