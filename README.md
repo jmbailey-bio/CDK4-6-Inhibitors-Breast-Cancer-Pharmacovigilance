@@ -1,7 +1,10 @@
 # Comparative Pharmacovigilance and FDA Label Alignment of CDK4/6 Inhibitors in Early and Metastatic Breast Cancer
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24931604.svg)](https://doi.org/10.5281/zenodo.24931604)
+
 **Author:** Jacob M. Bailey (Independent Researcher, ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772))  
 **Contact:** `jacob.michael.bailey@gmail.com`  
+**Zenodo DOI:** [10.5281/zenodo.24931604](https://doi.org/10.5281/zenodo.24931604)  
 **Preprint:** [`CDK4_6_Inhibitors_Breast_Cancer_Pharmacovigilance_Preprint.pdf`](CDK4_6_Inhibitors_Breast_Cancer_Pharmacovigilance_Preprint.pdf) | [`CDK4_6_Inhibitors_Breast_Cancer_Pharmacovigilance_Preprint.md`](CDK4_6_Inhibitors_Breast_Cancer_Pharmacovigilance_Preprint.md)
 
 ## Overview

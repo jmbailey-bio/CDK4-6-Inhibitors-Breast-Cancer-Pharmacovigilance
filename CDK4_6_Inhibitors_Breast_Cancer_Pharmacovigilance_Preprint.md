@@ -6,6 +6,7 @@ ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)
 Correspondence: jacob.michael.bailey@gmail.com
 
 **Date:** December 7, 2026  
+**DOI:** [10.5281/zenodo.24931604](https://doi.org/10.5281/zenodo.24931604)  
 **Repository:** [https://github.com/jmbailey-bio/CDK4-6-Inhibitors-Breast-Cancer-Pharmacovigilance](https://github.com/jmbailey-bio/CDK4-6-Inhibitors-Breast-Cancer-Pharmacovigilance)  
 **Study Scope:** Retrospective computational synthesis of public ClinicalTrials.gov API v2 registries, OpenFDA FAERS reports, and 2026 FDA prescribing information. This analysis is prepared strictly for a peer-reviewed scientific audience and does not constitute clinical care or prescribing guidance.
 
@@ -180,7 +181,7 @@ Because high volumes of non-serious consumer tolerability reports (such as abema
 
 ![Figure 2](figures/fig2_faers_cdk46_disproportionality_heatmap.png)
 
-*Figure 2. Pillar 2 breast-cancer-stratified OpenFDA FAERS surveillance (N = 328,235 all / 255,569 `serious:1`; snapshot 2026-10-28). Panel A maps log₂(ROR) across all three CDK4/6i and five comparators (\* = positive signal: a ≥ 3, ROR_lo > 1.0, IC025 > 0, q_BH < 0.05). Panel B shows serious-share dilution shifts (`all_reports` ○ → `serious:1` ◆), highlighting seven signals newly unmasked upon restriction (yellow bands). Panel C tracks 2018–2026 annual serious BC shares (including Ribociclib's 2023 peak, 2024 dip, and post-2024 rebound), and Panel D compares matched Jan–Sep 2024–2026 volumes.*
+*Figure 2. Pillar 2 breast-cancer-stratified OpenFDA FAERS surveillance (N = 328,235 all / 255,569 `serious:1`; snapshot 2026-10-28). Panel A maps log₂(ROR) across all three CDK4/6i and five comparators (\* = positive signal: a ≥ 3, ROR_lo > 1.0, IC025 > 0, q_BH < 0.05). Panel B shows serious-share dilution shifts (`all_reports` ○ → `serious:1` ◆), highlighting five of the seven signals newly unmasked upon restriction (yellow bands; palbociclib true AKI and fatal outcome also unmasked). Panel C tracks 2018–2026 annual serious BC shares (including Ribociclib's 2023 peak, 2024 dip, and post-2024 rebound), and Panel D compares matched Jan–Sep 2024–2026 volumes.*
 
 ---
 
@@ -344,7 +345,7 @@ Across 16,973 pivotal Phase 3 clinical trial participants, 328,235 breast-cancer
 
 ## Data & Code Availability
 
-All analysis scripts (`ctgov_cdk46_safety_analysis.py`, `faers_cdk46_analysis.py`, `faers_cdk46_ddi_forensics.py`, `fda_label_audit_cdk46.py`, `openfda_client.py`, `make_figures.py`, `build_pdf.py`), eight tracked empirical CSV datasets, and 300-DPI figures are publicly archived under the MIT License at [https://github.com/jmbailey-bio/CDK4-6-Inhibitors-Breast-Cancer-Pharmacovigilance](https://github.com/jmbailey-bio/CDK4-6-Inhibitors-Breast-Cancer-Pharmacovigilance). No individual-level protected health information was accessed; all data originate from public de-identified FDA and ClinicalTrials.gov endpoints.
+All analysis scripts (`ctgov_cdk46_safety_analysis.py`, `faers_cdk46_analysis.py`, `faers_cdk46_ddi_forensics.py`, `fda_label_audit_cdk46.py`, `openfda_client.py`, `make_figures.py`, `build_pdf.py`), eight tracked empirical CSV datasets, and 300-DPI figures are publicly archived under the MIT License at [https://github.com/jmbailey-bio/CDK4-6-Inhibitors-Breast-Cancer-Pharmacovigilance](https://github.com/jmbailey-bio/CDK4-6-Inhibitors-Breast-Cancer-Pharmacovigilance) and Zenodo ([10.5281/zenodo.24931604](https://doi.org/10.5281/zenodo.24931604)). No individual-level protected health information was accessed; all data originate from public de-identified FDA and ClinicalTrials.gov endpoints.
 
 ---
 
